@@ -1,5 +1,8 @@
 # Inro ([印籠][inro])
 
+> [!NOTE]
+> **Inro v1 is no longer actively maintained.** Development has moved to the v2 rewrite on the [`v2` branch](https://github.com/Yangmoooo/inro/tree/v2). `v1.4.0` remains available as the final v1 release.
+
 A minimalist, configuration-driven tool for installing and managing your favorite command-line tools.
 
 Inro fetches command-line tools from GitHub Releases or declarative direct download URLs and installs them under your home directory. It normally needs no admin rights; on Windows, creating the managed symlinks requires Developer Mode or an elevated shell.
